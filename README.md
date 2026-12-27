@@ -34,8 +34,8 @@
 
 ### 🔗 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL](YOUR_LINKEDIN_URL)
-- LeetCode: [Your LeetCode Profile](YOUR_LEETCODE_URL)
+- LinkedIn: [Your LinkedIn URL](https://www.linkedin.com/in/nakulsharma97)
+- LeetCode: [Your LeetCode Profile](https://leetcode.com/u/nakulsharma97)
 - Email: [nakulsharma978397@gmail.com](mailto:nakulsharma978397@gmail.com)
 
 ---
